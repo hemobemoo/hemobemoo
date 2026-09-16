@@ -4,10 +4,6 @@ I am always looking for the top of every good thing so that I can be distinguish
 Turning complexity into simplicity with comprehensive ideas would help us accomplish our goals. So, that is what I usually do when dealing with other people on certain topics.💯
 - 📫 How to reach me :
   
-Email==> ibrahimmelhem2005@gmail.com
-
-Phone Number==> +962 798027472
-
 linkedIn account==> http://www.linkedin.com/in/ibrahim-melhem-7a88572b7
   
 
