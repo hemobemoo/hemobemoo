@@ -72,7 +72,7 @@ Coding agents write most of my code now. What I bring is knowing **what** to bui
 - 🥈 **2nd place**, Arab AI Olympiad – Jordan, Machine Learning track; went on to the regional round in Egypt
 - 🇺🇳 **Digital Transformation Intern, UNRWA**: built Microsoft Fabric ETL/ELT pipelines and Power BI reports for management
 - 🎓 **Top 5% of cohort**, Correlation One Advanced Data Analytics (Honors)
-- 📜 Google Advanced Data Analytics · Huawei HCIA-AI · IBM AI Engineering
+- 📜 Google Advanced Data Analytics · IBM AI Engineering
 
 ---
 
